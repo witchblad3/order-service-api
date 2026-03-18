@@ -1,17 +1,5 @@
 # API сервиса управления заказами
-
-Тестовое задание реализовано в стиле:
-
-- **тонкий контроллер**
-- **FormRequest → DTO (Spatie Laravel Data) → Action**
-- **вся работа с Eloquent и БД вынесена в repository layer**
-- **ответы через API Resources**
-- **ошибки — единый JSON**
-- **очередь Redis + Job на экспорт заказа**
-- **Docker: app + nginx + mysql + redis**
-
 ## Архитектура
-
 ### Поток запроса
 
 `Request -> DTO -> Action -> Repository -> Resource`
